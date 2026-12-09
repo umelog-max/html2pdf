@@ -1,0 +1,13 @@
+{
+  "name": "html2pdf",
+  "version": "1.0.0",
+  "description": "ローカルHTMLファイルを見やすくPDFに変換する都度実行CLI",
+  "type": "module",
+  "bin": { "html2pdf": "./html2pdf.js" },
+  "scripts": {
+    "convert": "node html2pdf.js"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}
